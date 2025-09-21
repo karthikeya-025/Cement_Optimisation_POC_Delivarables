@@ -1,0 +1,74 @@
+# Core libraries
+pandas
+numpy
+requests
+python-dotenv
+
+# Streamlit
+streamlit
+
+# FastAPI stack
+fastapi
+uvicorn
+python-multipart
+sse-starlette
+starlette
+
+# Google Cloud
+google-cloud-aiplatform
+google-ai-generativelanguage
+google-api-core
+google-api-python-client
+google-auth
+google-auth-httplib2
+google-cloud-storage
+google-crc32c
+
+# LangChain
+langchain
+langchain-google-vertexai
+
+# AI / ML
+pymoo
+joblib
+scikit-learn
+tiktoken
+openai
+
+# Async / HTTP
+aiohttp
+aiohttp-retry
+httpx
+httpx-sse
+anyio
+sniffio
+yarl
+multidict
+
+# Utilities
+attrs
+typing-extensions
+packaging
+pyyaml
+python-dateutil
+pytz
+
+# Database / ORM
+SQLAlchemy
+alembic
+sqlalchemy-spanner
+peewee
+
+# Visualization
+altair
+pydeck
+graphviz
+
+# Other useful packages
+beautifulsoup4
+twilio
+tqdm
+protobuf
+grpcio
+certifi
+cryptography

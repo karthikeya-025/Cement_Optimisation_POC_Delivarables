@@ -1,0 +1,14 @@
+coastal-sector-472306-s8-b05467fe210c.json
+.env
+data/
+__pycache__
+.venv/
+.vscode/
+.ipynb_checkpoints/
+.DS_Store
+.idea/
+Hackathon_Projects.code-workspace
+/git_karthikeya_025
+/git_karthikeya_025.pub
+/final_regressor.sav
+/scaler.pkl
